@@ -1,9 +1,9 @@
-import distance from 'gl-vec3/distance'
-import squaredDistance from 'gl-vec3/squaredDistance'
+import distance from 'gl-vec3/distance.js'
+import squaredDistance from 'gl-vec3/squaredDistance.js'
 import { default as $debug } from 'debug'
 
-import { Face } from './Face'
-import { Vertex } from './Vertex'
+import { Face } from './Face.js'
+import { Vertex } from './Vertex.js'
 
 const debug = $debug('quickhull3d:halfedge')
 

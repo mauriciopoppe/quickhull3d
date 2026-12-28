@@ -1,5 +1,5 @@
-import { Vec3Like } from './types'
-import { Face } from './Face'
+import { Vec3Like } from './types.js'
+import { Face } from './Face.js'
 
 export class Vertex {
   point: Vec3Like

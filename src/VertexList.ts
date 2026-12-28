@@ -1,4 +1,4 @@
-import { Vertex } from './Vertex'
+import { Vertex } from './Vertex.js'
 
 export class VertexList {
   private head: Vertex | null

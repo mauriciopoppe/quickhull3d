@@ -1,7 +1,7 @@
 import getPlaneNormal from 'get-plane-normal'
 
-import { QuickHull, QuickHullOptions } from './QuickHull'
-import { Face, Vec3Like } from './types'
+import { QuickHull, QuickHullOptions } from './QuickHull.js'
+import { Face, Vec3Like } from './types.js'
 
 export type Point = Vec3Like
 export { Vec3Like, Face, QuickHullOptions, QuickHull }

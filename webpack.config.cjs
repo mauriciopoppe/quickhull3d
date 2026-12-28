@@ -32,6 +32,7 @@ module.exports = {
     ]
   },
   resolve: {
+    extensionAlias: { '.js': ['.ts', '.js'] },
     extensions: ['.tsx', '.ts', '.js']
   },
   plugins

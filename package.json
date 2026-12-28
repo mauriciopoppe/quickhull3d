@@ -31,6 +31,7 @@
     "test": "jest",
     "test:debug": "DEBUG=quickhull3d:* jest",
     "build": "npm run clean && npm run build:typescript && npm run build:webpack",
+    "postbuild": "node test/esm.mjs",
     "build:webpack": "NODE_ENV=production webpack",
     "build:typescript": "tsc",
     "deploy": "node deploy.cjs",
@@ -56,6 +57,7 @@
     "get-plane-normal": "^1.0.0",
     "gl-mat4": "^1.2.0",
     "gl-quat": "^1.0.0",
+    "gl-vec3": "^1.1.3",
     "gl-vec4": "^1.0.1",
     "monotone-convex-hull-2d": "^1.0.1",
     "point-line-distance": "^1.0.0"
